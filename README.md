@@ -1,6 +1,6 @@
 ### Hi there, I'm Noam! 👋
 
-- 🎓 3rd-year Computer Software Engineering student at Bar-Ilan University (graduating July 2028).
+- 🎓 3rd-year Computer Software Engineering student at Bar-Ilan University.
 - 💻 Focused on backend systems, algorithmic optimization, and clean software architecture.
 - 📚 Relevant Coursework: Data Structures, Algorithms, Operating Systems, Computer Architecture, Database Systems, Computability & Complexity.
 
