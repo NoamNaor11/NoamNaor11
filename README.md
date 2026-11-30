@@ -1,16 +1,34 @@
-## Hi there 👋
+### Hi there, I'm Noam! 👋
 
-<!--
-**NoamNaor11/NoamNaor11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 3rd-year Computer Software Engineering student at Bar-Ilan University (graduating July 2028).
+- 💻 Focused on backend systems, algorithmic optimization, and clean software architecture.
+- 📚 Relevant Coursework: Data Structures, Algorithms, Operating Systems, Computer Architecture, Database Systems, Computability & Complexity.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📌 Featured Projects
+
+- **[Planix — Automated Exam Scheduling Engine](https://github.com/shirbenhamu/Planix)** — Python desktop/CLI application that generates and ranks conflict-free exam timetables (5-person Agile team). Designed the core MVP architecture, data models, input parsers, and caching layer; led the v3.0–v4.0 sprint (188 Jira tasks, Git Flow code reviews) and integrated multiprocessing background workers with a sparse byte-offset index.
+- **[DriveNMS — Cloud Storage System](https://github.com/shakedlevy21/DriveNMS)** — Full-stack Google Drive-inspired file management platform containerized with Docker, combining a multi-threaded C++ TCP server (thread pool, RLE compression, KMP search), a JWT-secured Node.js REST API, and a React/Expo client.
+
+---
+
+### 🛠 Tech Stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 📫 Contact
+
+- **LinkedIn:** [linkedin.com/in/noam-naor-36a03429a](https://www.linkedin.com/in/noam-naor-36a03429a)
+- **Email:** noamnaor888@gmail.com
