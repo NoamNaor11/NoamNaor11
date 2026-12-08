@@ -10,7 +10,12 @@
 
 - **[Planix — Automated Exam Scheduling Engine](https://github.com/NoamNaor11/Planix)** — Python desktop/CLI application that generates and ranks conflict-free exam timetables (5-person Agile team). Designed the core MVP architecture, data models, input parsers, and caching layer; led the v3.0–v4.0 sprint (188 Jira tasks, Git Flow code reviews) and integrated multiprocessing background workers with a sparse byte-offset index.
 - **[DriveNMS — Cloud Storage System](https://github.com/NoamNaor11/DriveNMS)** — Full-stack Google Drive-inspired file management platform containerized with Docker, combining a multi-threaded C++ TCP server (thread pool, RLE compression, KMP search), a JWT-secured Node.js REST API, and a React/Expo client.
+---
+
+### 🧮 LeetCode
+
 - **[LeetCode Solutions](https://github.com/NoamNaor11/LeetCode)** — Python archive of data structures and algorithms solutions synced via LeetHub, tracking runtime and memory performance across core problem patterns.
+
 ---
 
 ### 🛠 Tech Stack
